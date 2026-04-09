@@ -1,3 +1,8 @@
+'''Car Class Program
+By Grace LeVoir
+4 - 9 - 26'''
+
+
 # Program # 2: Car Class
 # Write a class named Car that has the following data attributes:
 
@@ -12,3 +17,42 @@
 # The brake method should subtract 5 from the speed data attribute each time it is called.
 # The get_speed method should return the current speed.
 # Next, design a program that creates a Car object then calls the accelerate method five times.  After each call to the accelerate method, get the current speed of the car and display it.  The call the brake method.  After each call to the brake method, get the current speed of the car and display it.
+
+
+class Car:
+    def __init__(self, year_model, make, speed):
+        self.year_model = year_model
+        self.make = make
+        self.speed = 0
+
+    def accelerate(self):
+        self.speed += 5
+
+    def brake(self):
+        self.speed -= 5
+
+    def get_speed(self):
+        return self.speed
+
+car1 = Car("1999", "Rolls Royce",90)
+car1.accelerate()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.accelerate()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.accelerate()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.accelerate()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.accelerate()
+print(f'The current speed is {car1.get_speed()}mph')
+
+car1.brake()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.brake()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.brake()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.brake()
+print(f'The current speed is {car1.get_speed()}mph')
+car1.brake()
+print(f'The current speed is {car1.get_speed()}mph')
